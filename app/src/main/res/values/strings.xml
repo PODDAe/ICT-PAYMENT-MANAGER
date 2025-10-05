@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Student Fee Manager</string>
+    <string name="add_student">Add Student</string>
+    <string name="send_reminders">Send Reminders</string>
+</resources>
